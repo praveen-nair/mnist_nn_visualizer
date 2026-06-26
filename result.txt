@@ -1,0 +1,21 @@
+MNIST Hyperparameter Search Results
+====================================
+
+Experiment Budget Used: 3 / 30
+
+| # | LR    | Batch | Epochs | Optimizer | Weight Decay | Val Accuracy |
+|---|-------|-------|--------|-----------|--------------|--------------|
+| 1 | 0.001 |    64 |      5 | adam      |          0.0 |       0.9441 |
+| 2 | 0.001 |    64 |     10 | adam      |          0.0 |       0.9491 |
+| 3 | 0.001 |    64 |     15 | adam      |          0.0 |       0.9583 |
+
+Best Configuration (Experiment 3)
+----------------------------------
+LEARNING_RATE = 0.001
+BATCH_SIZE    = 64
+EPOCHS        = 15
+OPTIMIZER     = adam
+WEIGHT_DECAY  = 0.0
+
+Final Val Accuracy: 0.9583
+Model saved to: model.pth
